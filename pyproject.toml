@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wbinom-lab"
+version = "0.1.0"
+description = "Exact maximizing input for a weighted partial sum of binomial coefficients (arXiv:2612.27894)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["wbinom_lab"]
